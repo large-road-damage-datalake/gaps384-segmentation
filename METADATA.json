@@ -4,8 +4,8 @@
     "id": "gaps384-segmentation",
     "name": "GAPs384",
     "short_name": "gaps384-seg",
-    "description": "Segmentation packaging of GAPs384 from pavement-crack-detection, with pixel-level crack masks and top-down road-surface imagery.",
-    "year": 2017,
+    "description": "GAPs384 is a pixel-level pavement crack segmentation subset of the German Asphalt Pavement Distress (GAPs v1) dataset introduced by Yang et al. (2020) for 384 top-down road-surface images (distributed in a 404-image folder where 20 images do not have mask files).",
+    "year": 2020,
     "family_name": "GAPs",
     "subset_name": "384",
     "family_description": "GAPs is a German top-down pavement distress dataset family with segmentation labels across multiple subsets (GAPs384, GAPsV2, and GAPs10m)."
@@ -30,7 +30,7 @@
     "family_description": "GAPs is a German top-down pavement distress dataset family with segmentation labels across multiple subsets (GAPs384, GAPsV2, and GAPs10m)."
   },
   "imaging_setup": {
-    "camera": "Road-surface inspection imaging setup",
+    "camera": "Surface camera system on certified mobile mapping vehicle",
     "camera_viewpoint": [
       "top-down"
     ],
@@ -126,8 +126,13 @@
         "annotation_coverage": 0.9455,
         "dataset_size": "1.63 GB",
         "dataset_size_bytes": 1747773152,
-        "dataset_file_count": 1172
+        "dataset_file_count": 1172,
+        "annotated": true
       }
+    },
+    "n_images_in_annotated_splits": 404,
+    "integrity": {
+      "images_without_annotation_file": 20
     }
   },
   "geographic_coverage": {
@@ -139,69 +144,99 @@
         "annotation_coverage": 0.9455
       }
     ],
-    "temporal_scope": "Published 2017, reused in 2019 benchmarking"
+    "temporal_scope": "GAPs v1 imagery published 2017; GAPs384 pixel-level masks introduced in 2019/2020 (IEEE T-ITS Vol. 21, No. 4)"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level masks distributed via source repository data package",
+    "annotation_quality": "Pixel-level binary crack masks created by Yang et al. for 384 images selected from GAPs v1 (382 masks contain foreground crack components and 2 masks, train_1344 and train_1369, are empty background; the distributed directory contains 404 images, including 20 without mask files, plus 384 .png and 384 .txt mask files).",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published benchmark dataset"
   },
   "authors": [
     {
       "name": "Markus Eisenbach",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Ilmenau University of Technology, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Ronny Stricker",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Ilmenau University of Technology, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Daniel Seichter",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Ilmenau University of Technology, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Karl Amende",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Ilmenau University of Technology, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Klaus Debes",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Ilmenau University of Technology, Ilmenau, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Maximilian Sesselmann",
-      "affiliation": "LEHMANN + PARTNER GmbH",
+      "affiliation": "LEHMANN + PARTNER GmbH, Erfurt, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Dirk Ebersbach",
-      "affiliation": "LEHMANN + PARTNER GmbH",
+      "affiliation": "LEHMANN + PARTNER GmbH, Erfurt, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Ulrike Stoeckert",
-      "affiliation": "German Federal Road Research Institute (BASt)",
+      "affiliation": "German Federal Road Research Institute (BASt), Bergisch Gladbach, Germany",
       "role": "Dataset Creator"
     },
     {
       "name": "Horst-Michael Gross",
-      "affiliation": "Ilmenau University of Technology",
+      "affiliation": "Neuroinformatics and Cognitive Robotics Lab, Ilmenau University of Technology, Ilmenau, Germany",
       "role": "Dataset Creator"
+    },
+    {
+      "name": "Fan Yang",
+      "affiliation": "Department of Computer and Information Sciences, Temple University, Philadelphia, USA",
+      "role": "Dataset Annotator"
+    },
+    {
+      "name": "Lei Zhang",
+      "affiliation": "Department of Radiology, University of Pittsburgh, Pittsburgh, USA",
+      "role": "Dataset Annotator"
+    },
+    {
+      "name": "Sijia Yu",
+      "affiliation": "Department of Computer and Information Sciences, Temple University, Philadelphia, USA",
+      "role": "Dataset Annotator"
+    },
+    {
+      "name": "Danil Prokhorov",
+      "affiliation": "Toyota Research Institute, Ann Arbor, USA",
+      "role": "Dataset Annotator"
+    },
+    {
+      "name": "Xue Mei",
+      "affiliation": "Toyota Research Institute, Ann Arbor, USA",
+      "role": "Dataset Annotator"
+    },
+    {
+      "name": "Haibin Ling",
+      "affiliation": "Department of Computer and Information Sciences, Temple University, Philadelphia, USA",
+      "role": "Dataset Annotator"
     }
   ],
   "license": "No explicit license stated in source repository",
   "links": {
     "github": "https://github.com/large-road-damage-datalake/gaps384-segmentation",
     "download": "https://github.com/fyangneil/pavement-crack-detection",
-    "paper": "https://ieeexplore.ieee.org/abstract/document/7966101",
+    "paper": "https://ieeexplore.ieee.org/abstract/document/8694955",
     "homepage": "https://github.com/fyangneil/pavement-crack-detection"
   },
   "citation": {
-    "bibtex": "@inproceedings{eisenbach2017how,\n  title = {How to Get Pavement Distress Detection Ready for Deep Learning? A Systematic Approach.},\n  author = {Eisenbach, Markus and Stricker, Ronny and Seichter, Daniel and Amende, Karl and Debes, Klaus and Sesselmann, Maximilian and Ebersbach, Dirk and Stoeckert, Ulrike and Gross, Horst-Michael},\n  booktitle = {International Joint Conference on Neural Networks (IJCNN)},\n  pages = {2039--2047},\n  year = {2017},\n  doi = {10.1109/IJCNN.2017.7966101},\n  url = {https://ieeexplore.ieee.org/abstract/document/7966101}\n}\n\n@article{yang2019feature,\n  title = {Feature Pyramid and Hierarchical Boosting Network for Pavement Crack Detection},\n  author = {Yang, Fan and Zhang, Lei and Yu, Sijia and Prokhorov, Danil and Mei, Xue and Ling, Haibin},\n  journal = {IEEE Transactions on Intelligent Transportation Systems},\n  year = {2019},\n  url = {https://ieeexplore.ieee.org/abstract/document/8694955}\n}"
+    "bibtex": "@article{yang2020fphbn,\n  title = {Feature Pyramid and Hierarchical Boosting Network for Pavement Crack Detection},\n  author = {Yang, Fan and Zhang, Lei and Yu, Sijia and Prokhorov, Danil and Mei, Xue and Ling, Haibin},\n  journal = {IEEE Transactions on Intelligent Transportation Systems},\n  volume = {21},\n  number = {4},\n  pages = {1525--1535},\n  year = {2020},\n  doi = {10.1109/TITS.2019.2910595},\n  url = {https://ieeexplore.ieee.org/abstract/document/8694955}\n}\n\n@inproceedings{eisenbach2017how,\n  title = {How to Get Pavement Distress Detection Ready for Deep Learning? A Systematic Approach.},\n  author = {Eisenbach, Markus and Stricker, Ronny and Seichter, Daniel and Amende, Karl and Debes, Klaus and Sesselmann, Maximilian and Ebersbach, Dirk and Stoeckert, Ulrike and Gross, Horst-Michael},\n  booktitle = {International Joint Conference on Neural Networks (IJCNN)},\n  pages = {2039--2047},\n  year = {2017},\n  doi = {10.1109/IJCNN.2017.7966101},\n  url = {https://ieeexplore.ieee.org/abstract/document/7966101}\n}"
   },
   "tags": [
     "segmentation",
@@ -213,9 +248,9 @@
   ],
   "source_publication": {
     "dataset_doi": "Not provided",
-    "article_doi": "10.1109/IJCNN.2017.7966101",
-    "article_title": "How to Get Pavement Distress Detection Ready for Deep Learning? A Systematic Approach.",
-    "journal": "2017 International Joint Conference on Neural Networks (IJCNN)",
-    "year": 2017
+    "article_doi": "10.1109/TITS.2019.2910595",
+    "article_title": "Feature Pyramid and Hierarchical Boosting Network for Pavement Crack Detection",
+    "journal": "IEEE Transactions on Intelligent Transportation Systems",
+    "year": 2020
   }
 }

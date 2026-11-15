@@ -2,15 +2,15 @@
 
 ## Overview
 
-GAPs384 is a task-specific segmentation package derived from the pavement-crack-detection project.
+GAPs384 is a pixel-level pavement crack segmentation benchmark introduced by Yang et al. (2020), constructed by manually annotating 384 images selected from the German Asphalt Pavement Distress (GAPs v1) dataset.
 
 - Task: segmentation
-- Images: 404
+- Images: 404 (384 with ground-truth mask files; 382 non-empty crack masks)
 - Annotations: 2648
 - Classes: 1 (crack)
 - Annotation format: paired PNG masks
 
-This local raw copy contains 384 valid image-mask pairs under the provided folder.
+The distributed dataset archive (`fyangneil/pavement-crack-detection`) contains 404 top-down road-surface images (`1920x1080`, including 20 images without mask files) alongside 384 `.png` and 384 `.txt` mask files.
 
 ## Source Dataset
 
