@@ -3,7 +3,7 @@
 - Dataset package: GAPs384
 - Source dataset: GAPs384
 - Task: segmentation
-- Image count: 404
+- Image count: 384
 - Annotation count: 2648
 - Class setup: 1 (crack)
 

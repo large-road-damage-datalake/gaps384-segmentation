@@ -4,7 +4,7 @@
     "id": "gaps384-segmentation",
     "name": "GAPs384",
     "short_name": "gaps384-seg",
-    "description": "GAPs384 is a pixel-level pavement crack segmentation subset of the German Asphalt Pavement Distress (GAPs v1) dataset introduced by Yang et al. (2020) for 384 top-down road-surface images (distributed in a 404-image folder where 20 images do not have mask files).",
+    "description": "GAPs384 is a pixel-level pavement crack segmentation subset of the German Asphalt Pavement Distress (GAPs v1) dataset introduced by Yang et al. (2020) for 384 top-down road-surface images.",
     "year": 2020,
     "family_name": "GAPs",
     "subset_name": "384",
@@ -41,7 +41,7 @@
     "resolution_details": [
       {
         "resolution": "1920x1080",
-        "count": 404
+        "count": 384
       }
     ],
     "resolution_by_country": [
@@ -53,7 +53,7 @@
         "resolution_details": [
           {
             "resolution": "1920x1080",
-            "count": 404
+            "count": 384
           }
         ]
       }
@@ -107,47 +107,44 @@
     "unresolved_labels": []
   },
   "statistics": {
-    "n_images": 404,
+    "n_images": 384,
     "n_annotations": 2648,
     "n_images_with_annotations": 382,
-    "average_annotations_per_image": 6.554455445544554,
-    "dataset_size": "1.63 GB",
-    "dataset_size_bytes": 1747773152,
-    "dataset_file_count": 1172,
+    "average_annotations_per_image": 6.895833333333333,
+    "dataset_size": "1.62 GB",
+    "dataset_size_bytes": 1740470554,
+    "dataset_file_count": 1152,
     "image_format": "png_masks",
     "class_distribution": {
       "crack": 2648
     },
     "split": {
       "data": {
-        "n_images": 404,
+        "n_images": 384,
         "percentage": 1.0,
         "n_images_with_annotations": 382,
-        "annotation_coverage": 0.9455,
-        "dataset_size": "1.63 GB",
-        "dataset_size_bytes": 1747773152,
-        "dataset_file_count": 1172,
+        "annotation_coverage": 0.9948,
+        "dataset_size": "1.62 GB",
+        "dataset_size_bytes": 1740470554,
+        "dataset_file_count": 1152,
         "annotated": true
       }
     },
-    "n_images_in_annotated_splits": 404,
-    "integrity": {
-      "images_without_annotation_file": 20
-    }
+    "n_images_in_annotated_splits": 384
   },
   "geographic_coverage": {
     "countries": [
       {
         "name": "Germany",
-        "image_count": 404,
+        "image_count": 384,
         "annotated_image_count": 382,
-        "annotation_coverage": 0.9455
+        "annotation_coverage": 0.9948
       }
     ],
     "temporal_scope": "GAPs v1 imagery published 2017; GAPs384 pixel-level masks introduced in 2019/2020 (IEEE T-ITS Vol. 21, No. 4)"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level binary crack masks created by Yang et al. for 384 images selected from GAPs v1 (382 masks contain foreground crack components and 2 masks, train_1344 and train_1369, are empty background; the distributed directory contains 404 images, including 20 without mask files, plus 384 .png and 384 .txt mask files).",
+    "annotation_quality": "Pixel-level binary crack masks created by Yang et al. for 384 images selected from GAPs v1 (382 masks contain foreground crack components and 2 are empty background).",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published benchmark dataset"
   },
