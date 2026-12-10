@@ -147,6 +147,28 @@
     },
     "n_images_in_annotated_splits": 384
   },
+  "image_overlap": {
+    "n_unique_images": 0,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [
+      {
+        "dataset": "gapsv2-segmentation",
+        "n_images": 384,
+        "relation": "copies",
+        "detail": "Every GAPS384 image is a re-encoded copy of a GAPSv2 image."
+      }
+    ],
+    "duplicate_files": 0,
+    "reused_by": [
+      {
+        "dataset": "crackseg9k-segmentation",
+        "n_images": 383,
+        "relation": "crops",
+        "detail": "Tiles cut from GAPS384 images, which are themselves copies of GAPSv2 images."
+      }
+    ]
+  },
   "geographic_coverage": {
     "countries": [
       {
